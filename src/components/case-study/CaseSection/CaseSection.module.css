@@ -36,10 +36,153 @@
   margin-top: 48px;
 }
 
+/* ——— Collapsible chapter: heading row with a plus / minus, content slides open ——— */
+.collapsible {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* First collapsible chapter keeps the usual gap after the open chapters */
+.section:not(.collapsible) + .collapsible {
+  margin-top: 96px;
+}
+
+.last {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 36px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.heading {
+  font: inherit;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+}
+
+.toggle .title {
+  display: block;
+  font-size: 28px;
+  transition: color 0.2s ease;
+}
+
+.toggle:hover .title {
+  color: var(--color-eyebrow);
+}
+
+.icon {
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-card);
+  transition: background-color 0.2s ease, transform 0.4s var(--ease-out);
+}
+
+.icon::before,
+.icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-heading);
+  transform: translate(-50%, -50%);
+}
+
+.icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+  transition: transform 0.3s var(--ease-out);
+}
+
+.toggle:hover .icon {
+  background: #e6e8ec;
+}
+
+.open .icon {
+  transform: rotate(180deg);
+}
+
+.open .icon::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+/* Height animation via grid rows (0fr → 1fr) */
+.panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s var(--ease-out);
+}
+
+.open .panel {
+  grid-template-rows: 1fr;
+}
+
+.panelInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.open .panelInner {
+  padding-bottom: 72px;
+}
+
+.panelInner > .body:first-child {
+  margin-top: 0;
+}
+
+.toggle .eyebrow,
+.toggle .title {
+  display: block;
+}
+
 @media (max-width: 809px) {
   .section {
     margin-top: 64px;
     padding-top: 64px;
+  }
+
+  .collapsible {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .section:not(.collapsible) + .collapsible {
+    margin-top: 64px;
+  }
+
+  .toggle {
+    padding: 26px 0;
+  }
+
+  .toggle .title {
+    font-size: 21px;
+  }
+
+  .icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .open .panelInner {
+    padding-bottom: 48px;
   }
 
   .title {

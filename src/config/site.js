@@ -5,8 +5,8 @@ export const site = {
   // Drop your photo in /public/images/avatar.jpg and set: avatar: '/images/avatar.jpg'
   avatar: null,
   tagline: 'I build digital products that feel alive. Websites, web apps and dashboards with smooth micro interactions, cinematic motion and clean, fast code.',
-  email: 'hello@dinesh.design',
-  scheduleUrl: 'https://cal.com/',
+  email: 'dineshbabu1748@gmial.com',
+  scheduleUrl: 'https://cal.com/dcraft-tnljk4/intro-call-with-dinesh', // opens as a popup (hooks/useCalPopup.js)
   copyright: `Portfolio © ${new Date().getFullYear()} by Dinesh Babu`,
 };
 
@@ -38,7 +38,8 @@ export const footerLinks = [
 ];
 
 export const socialLinks = [
-  { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/' },
-  { label: 'Instagram', icon: 'instagram', href: 'https://www.instagram.com/' },
-  { label: 'YouTube', icon: 'youtube', href: 'https://www.youtube.com/' },
+  { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/in/dinesh-babu-bb016930a' },
+  { label: 'Call', icon: 'phone', href: 'tel:+91-638-309-1748' },
+  // { label: 'Instagram', icon: 'instagram', href: 'https://www.instagram.com/' },
+  // { label: 'YouTube', icon: 'youtube', href: 'https://www.youtube.com/' },
 ];

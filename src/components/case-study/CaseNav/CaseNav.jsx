@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import useScrollSpy from '@/hooks/useScrollSpy.js';
 import Icon from '@/components/ui/Icon/Icon.jsx';
+import { OPEN_SECTION_EVENT } from '../CaseSection/CaseSection.jsx';
 import styles from './CaseNav.module.css';
 
 /** Sticky pill nav: back link (Projects, or Experiments for concepts and ideas) + in-page section anchors with scroll-spy. */
@@ -10,6 +11,7 @@ export default function CaseNav({ sections, back = { to: '/', label: 'Projects' 
 
   const scrollTo = (event, id) => {
     event.preventDefault();
+    window.dispatchEvent(new CustomEvent(OPEN_SECTION_EVENT, { detail: id }));
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     history.replaceState(null, '', `#${id}`);
   };

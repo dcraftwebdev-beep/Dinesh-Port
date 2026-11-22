@@ -9,6 +9,9 @@ import { getCaseStudy } from '@/data/caseStudies/index.js';
 import NotFound from '../NotFound/NotFound.jsx';
 import styles from './ProjectDetail.module.css';
 
+// The first chapters are shown in full; the rest collapse into open-on-click rows
+const OPEN_SECTIONS = 2;
+
 export default function ProjectDetail() {
   const { slug } = useParams();
   const project = getProjectBySlug(slug);
@@ -31,8 +34,13 @@ export default function ProjectDetail() {
       />
       <Container size="narrow">
         <CaseHeader project={project} study={study} />
-        {study.sections.map((section) => (
-          <CaseSection key={section.id} section={section} />
+        {study.sections.map((section, i) => (
+          <CaseSection
+            key={section.id}
+            section={section}
+            collapsible={i >= OPEN_SECTIONS}
+            last={i === study.sections.length - 1}
+          />
         ))}
         <NextProjects projects={others} />
       </Container>

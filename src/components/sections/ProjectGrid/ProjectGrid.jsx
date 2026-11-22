@@ -2,8 +2,11 @@ import Container from '@/components/ui/Container/Container.jsx';
 import ProjectCard from '@/components/project/ProjectCard/ProjectCard.jsx';
 import styles from './ProjectGrid.module.css';
 
-/** bare: render only the grid (when placed inside a <Section> that already has a container). */
-export default function ProjectGrid({ projects, id = 'work', bare = false }) {
+/**
+ * bare: render only the grid (when placed inside a <Section> that already has a container).
+ * note: optional line shown above the grid.
+ */
+export default function ProjectGrid({ projects, id = 'work', bare = false, note }) {
   const grid = (
     <ul className={styles.grid}>
       {projects.map((project, index) => (
@@ -18,7 +21,10 @@ export default function ProjectGrid({ projects, id = 'work', bare = false }) {
 
   return (
     <section id={id} className={styles.section} aria-label="Selected work">
-      <Container>{grid}</Container>
+      <Container>
+        {note && <p className={styles.note}>{note}</p>}
+        {grid}
+      </Container>
     </section>
   );
 }

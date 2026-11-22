@@ -2,6 +2,31 @@
   scroll-margin-top: 24px;
 }
 
+.note {
+  max-width: 640px;
+  margin-bottom: 28px;
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  color: var(--color-text-muted);
+}
+
+.note strong {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.note a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(14, 17, 22, 0.25);
+  transition: text-decoration-color 0.2s ease;
+}
+
+.note a:hover {
+  text-decoration-color: currentColor;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -14,6 +39,11 @@
 }
 
 @media (max-width: 809px) {
+  .note {
+    margin-bottom: 20px;
+    font-size: var(--fs-small);
+  }
+
   .grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 36px;
