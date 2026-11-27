@@ -1,21 +1,21 @@
-// About page content. Photos go in /public/images/about/ — until then a soft gradient shows.
+// About page content. Photos live in /public/images/about/ and /public/images/interests/.
 export const intro = {
   greeting: 'Hi, I am Dinesh.',
-  headline: ['Product Designer focused', 'on clarity and real-world use'],
+  headline: ['Full stack developer who builds', 'things that feel alive'],
   paragraphs: [
-    'I work on web and digital products that need to be both simple and reliable. Most of my work lives in SaaS tools and internal platforms, where clarity matters more than decoration.',
-    'I started my career designing consumer apps, but quickly moved into more complex systems like dashboards, workflows and tools that teams use every day. That shift shaped how I think: structure first, visuals second.',
-    'I care about making things understandable. Reducing friction, removing noise, and helping users move forward without thinking too much about the interface itself.',
-    'Outside of work, I spend time exploring visual ideas, photography, and small side projects that let me experiment more freely.',
+    'I’ve worked with some of the biggest brands in Chennai and abroad, from Rela Hospital and Feathers Hotel to Synarchy in Dubai and Nairobi. Some sites I built from scratch, others I support and keep improving every week. 30+ client projects are live today.',
+    'I started on the frontend, turning Figma designs into React sites, and kept going deeper: Node.js APIs, PostgreSQL and Supabase, and internal tools like a Basecamp bot that runs my office lunch register every day.',
+    'What I care about most is how a product feels. Smooth motion, fast pages and small details that make people trust what they see. Lately that means 3D too, with Three.js and Blender.',
+    'Outside of work you will find me at the gym, on a run, or watching the sunset at Marina with a black coffee.',
   ],
   cta: { label: 'Book a call', icon: 'phone' },
 };
 
 export const gallery = [
-  { src: '/images/about/countryside.jpg', caption: 'Japanese countryside', tone: 'mountain' },
-  { src: '/images/about/studio.jpg', caption: 'My desk setup', tone: 'studio' },
-  { src: '/images/about/coffee.jpg', caption: 'Weekend coffee sketching', tone: 'coffee' },
-  { src: '/images/about/street.jpg', caption: 'Street photography walk', tone: 'street' },
+  { src: '/images/about/dinesh.webp', caption: 'That’s me, Dinesh', tone: 'studio' },
+  { src: '/images/interests/gym.avif', caption: 'Gym, most mornings', tone: 'mountain' },
+  { src: '/images/interests/sunset.webp', caption: 'Marina sunsets', tone: 'street' },
+  { src: '/images/interests/black-coffee.webp', caption: 'Black coffee, always', tone: 'coffee' },
 ];
 
 // Unsplash CDN image, cropped for the 40×35 chip thumbnail (2× for sharp retina display).

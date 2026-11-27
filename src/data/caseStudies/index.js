@@ -1,4 +1,6 @@
 // Client work
+import mprimeInteriors from './mprimeInteriors.js';
+import rssdi from './rssdi.js';
 import lunchRegister from './lunchRegister.js';
 import svtConstructions from './svtConstructions.js';
 import mediaBoostrsCms from './mediaBoostrsCms.js';
@@ -15,6 +17,8 @@ import avieraFinanceTeams from './avieraFinanceTeams.js';
 
 // Keyed by project slug (see data/projects.js)
 const caseStudies = {
+  'mprime-interiors': mprimeInteriors,
+  'rssdi-save-the-feet': rssdi,
   'lunch-register': lunchRegister,
   'svt-constructions': svtConstructions,
   'media-boostrs-cms': mediaBoostrsCms,

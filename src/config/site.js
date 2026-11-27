@@ -2,10 +2,9 @@
 export const site = {
   name: 'Dinesh Babu',
   initials: 'DB',
-  // Drop your photo in /public/images/avatar.jpg and set: avatar: '/images/avatar.jpg'
-  avatar: null,
+  avatar: '/images/avatar.webp',
   tagline: 'I build digital products that feel alive. Websites, web apps and dashboards with smooth micro interactions, cinematic motion and clean, fast code.',
-  email: 'dineshbabu1748@gmial.com',
+  email: 'dineshbabu1748@gmail.com',
   scheduleUrl: 'https://cal.com/dcraft-tnljk4/intro-call-with-dinesh', // opens as a popup (hooks/useCalPopup.js)
   copyright: `Portfolio © ${new Date().getFullYear()} by Dinesh Babu`,
 };

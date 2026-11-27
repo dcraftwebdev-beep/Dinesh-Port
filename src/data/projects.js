@@ -8,6 +8,29 @@ const SCREEN = 1920 / 947; // website screenshots
 export const projects = [
   // ——— Client work ———
   {
+    slug: 'mprime-interiors',
+    category: 'work',
+    status: 'In progress · 90%', // shown as a badge on the card
+    title: 'A grand 3D experience for a Coimbatore interior studio',
+    client: 'M Prime Interiors',
+    year: 2026,
+    theme: 'sunrise',
+    media: { type: 'image', src: '/projects/mprime/home.webp', url: 'M Prime Interiors', ratio: SCREEN, focus: 'left top' },
+    summary:
+      'An immersive interior design website with real 3D rooms, 360° views and cinematic scroll, built with Next.js, Three.js and Blender.',
+  },
+  {
+    slug: 'rssdi-save-the-feet',
+    category: 'client', // shown in the brands section on Home, with its own case study
+    title: 'RSSDI Save the Feet 2.0',
+    client: 'Healthcare · India · Built',
+    year: 2026,
+    theme: 'sky',
+    media: { type: 'image', src: '/projects/rssdi/login.webp', url: 'RSSDI Save the Feet 2.0', ratio: SCREEN, focus: 'left top' },
+    summary:
+      'A doctor portal, patient portal and multi level admin dashboard, built solo with React, Vite and PHP.',
+  },
+  {
     slug: 'lunch-register',
     category: 'work',
     title: 'Automating the office lunch register with a Basecamp bot',
@@ -159,6 +182,21 @@ export const projects = [
     summary:
       'Approval workflows, team spending and automations that help finance teams move faster with confidence.',
   },
+];
+
+// A glimpse of live client sites (first screen only). Cards open the live site in a new tab.
+// client line = industry · location · Built (made from scratch) or Support (ongoing updates and maintenance)
+const clientShot = (file, url) => ({ type: 'image', src: `/projects/clients/${file}.webp`, url, ratio: 1680 / 926 });
+
+export const clientSites = [
+  ...projects.filter((p) => p.category === 'client'),
+  { slug: 'client-rela', title: 'Rela Hospital', client: 'Healthcare · Chennai · Support', href: 'https://www.relainstitute.com/', theme: 'sky', media: clientShot('rela', 'relainstitute.com') },
+  { slug: 'client-feathers', title: 'Feathers Hotel', client: 'Hospitality · Chennai · Support', href: 'https://www.feathershotels.com/', theme: 'sunrise', media: clientShot('feathers', 'feathershotels.com') },
+  { slug: 'client-synarchy', title: 'Synarchy', client: 'Consulting · Dubai & Nairobi · Support', href: 'https://www.synarchygroup.com/', theme: 'blush', media: clientShot('synarchy', 'synarchygroup.com') },
+  { slug: 'client-vedacorp', title: 'Vedacorp', client: 'Investment banking · Chennai', href: 'https://vedacorp.com/', theme: 'blush', media: clientShot('vedacorp', 'vedacorp.com') },
+  { slug: 'client-kmc', title: 'KMC Institute of Health Sciences', client: 'Education · Kauvery', href: 'https://www.kmcinstituteofhealthsciences.com/', theme: 'ember', media: clientShot('kmc', 'kmcinstituteofhealthsciences.com') },
+  { slug: 'client-xpheno', title: 'Xpheno', client: 'Talent & staffing · India', href: 'https://www.xpheno.com/', theme: 'sunrise', media: clientShot('xpheno', 'xpheno.com') },
+  { slug: 'client-innate', title: 'Innate Travels', client: 'Travel · USA', href: 'https://innatetravel.com/', theme: 'sky', media: clientShot('innate', 'innatetravel.com') },
 ];
 
 export const workProjects = projects.filter((p) => p.category === 'work');

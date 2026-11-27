@@ -30,7 +30,7 @@ export default function ProjectDetail() {
     <article className={styles.page}>
       <CaseNav
         sections={navItems}
-        back={project.category === 'work' ? undefined : { to: '/experiments', label: 'Experiments' }}
+        back={['idea', 'concept'].includes(project.category) ? { to: '/experiments', label: 'Experiments' } : undefined}
       />
       <Container size="narrow">
         <CaseHeader project={project} study={study} />

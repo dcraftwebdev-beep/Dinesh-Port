@@ -3,6 +3,7 @@
 }
 
 .media {
+  position: relative;
   border-radius: 24px;
   overflow: hidden;
   transform: translateZ(0);
@@ -14,6 +15,33 @@
 
 .card:hover .media > * {
   transform: scale(1.025);
+}
+
+/* Badge for work in progress, sits over the cover */
+.status {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.status::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
 }
 
 .meta {

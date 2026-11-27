@@ -1,4 +1,4 @@
-// Resume content — from Dinesh_Babu_Resume_v3.docx
+// Resume content, from Dinesh_Babu_Next_js_Developer.pdf
 // `logo`: see components/ui/LogoTile for the supported shapes (icon, mark, src, text).
 import {
   siThreedotjs,
@@ -22,22 +22,31 @@ import {
 
 export const experience = [
   {
-    role: 'Senior Developer',
+    role: 'Full Stack Developer',
     company: 'Firebrand Labs',
     period: '2026 - Present',
     location: 'Chennai',
     logo: { text: 'F', bg: '#04111f', fg: '#ff7a45' },
     description:
-      'Design and develop websites using React.js, Next.js, WordPress, Webflow and Framer. Build scroll-based and interactive animations with GSAP and Framer Motion, develop Node.js APIs and integrate them with frontend applications, and optimize sites for speed, SEO and mobile responsiveness.',
+      'Develop and deploy websites and web apps with React.js, Next.js, WordPress, Webflow and Framer. Build Node.js and Express.js REST APIs and connect them to frontends and databases, keep live production sites fast, SEO friendly and mobile ready, and use Claude and Claude Code daily to speed up research, prototyping and debugging.',
   },
   {
-    role: 'Senior Developer & Team Lead',
+    role: 'Full Stack Developer',
+    company: 'Freelance',
+    period: '2024 - Present',
+    location: 'Chennai',
+    logo: { text: 'D', bg: '#5a2ee6', fg: '#ffffff' },
+    description:
+      'Design, build, host and maintain websites and web apps for clients in healthcare, construction, education, interior design and e-commerce. React + Supabase and WordPress/WooCommerce builds with API and database work, handling the full cycle from requirements to deployment, domains, hosting and ongoing support.',
+  },
+  {
+    role: 'Frontend Developer',
     company: 'Jayam Web Solutions',
     period: '2024 - 2025',
     location: 'Chennai',
     logo: { text: 'J', bg: '#1e6bff', fg: '#ffffff' },
     description:
-      'Converted Figma designs into pixel-perfect, responsive React.js websites. Integrated REST APIs, managed state with Redux Toolkit, and built reusable UI components to speed up development across projects.',
+      'Converted Figma designs into responsive React.js websites, integrated REST APIs, managed state with Redux Toolkit and built reusable UI components that sped up development across projects.',
   },
 ];
 
@@ -94,17 +103,18 @@ export const tools = [
 
 // Grouped skills — each group renders as a labelled row of chips
 export const skills = [
-  { label: 'Frontend', items: ['React.js', 'Next.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3'] },
-  { label: 'Backend', items: ['Node.js', 'REST APIs'] },
-  { label: 'CMS & No-Code', items: ['WordPress', 'Webflow', 'Framer'] },
-  { label: 'Animation', items: ['GSAP', 'ScrollTrigger', 'Framer Motion', 'Lenis', 'Lottie'] },
-  { label: 'UI & State', items: ['Tailwind CSS', 'Material UI', 'Bootstrap', 'Sass', 'Redux Toolkit'] },
-  { label: 'Tools', items: ['Git', 'GitHub', 'Vite', 'npm', 'Figma', 'Chrome DevTools', 'Lighthouse'] },
+  { label: 'Programming', items: ['JavaScript (ES6+)', 'PHP', 'SQL', 'Node.js', 'Express.js'] },
+  { label: 'Databases & Data', items: ['PostgreSQL', 'Supabase', 'REST APIs', 'CRUD systems', 'Dashboards & reporting'] },
+  { label: 'Frontend', items: ['Next.js', 'React.js', 'HTML5', 'CSS3', 'Tailwind CSS'] },
+  { label: '3D & Animation', items: ['Three.js', 'Blender', 'GSAP', 'ScrollTrigger', 'Framer Motion', 'Lenis', 'Lottie'] },
+  { label: 'Deployment & Hosting', items: ['Vercel', 'Git', 'GitHub', 'Vite', 'Domain & hosting setup'] },
+  { label: 'CMS', items: ['WordPress', 'Webflow', 'Framer'] },
+  { label: 'Tools', items: ['Chrome DevTools', 'Lighthouse', 'Basecamp API', 'Claude Code'] },
 ];
 
 export const education = [
-  { title: 'M.Sc. Computer Science', meta: '2022 to 2024 · Bharathidasan University' },
-  { title: 'B.Sc. Computer Science', meta: '2019 to 2022 · Bharathidasan University' },
+  { title: 'M.Sc. Computer Science', meta: '2022 to 2024 · Thanthai Periyar Government Arts & Science College' },
+  { title: 'B.Sc. Computer Science', meta: '2019 to 2022 · Thanthai Periyar Government Arts & Science College' },
 ];
 
 export const certifications = [
