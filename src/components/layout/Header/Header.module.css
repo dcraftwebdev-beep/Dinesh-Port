@@ -23,8 +23,9 @@
     padding-top: 24px;
   }
 
+  /* Mobile: nav first, photo below it */
   .inner {
-    flex-direction: column;
+    flex-direction: column-reverse;
     gap: 28px;
   }
 }
