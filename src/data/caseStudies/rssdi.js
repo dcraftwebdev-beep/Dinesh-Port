@@ -1,7 +1,7 @@
 // Case study: RSSDI Save the Feet 2.0, doctor and patient portals with a multi level admin dashboard.
 // Only the login screen is shown publicly; the dashboards hold patient data.
-const SCREEN = 1920 / 947;
-const SHOT = { type: 'image', src: '/projects/rssdi/login.webp', url: 'RSSDI Save the Feet 2.0', ratio: SCREEN, focus: 'left top' };
+const ADMIN_SHOT = { type: 'image', src: '/projects/rssdi/admin-login.webp', url: 'RSSDI Save the Feet 2.0 · Admin', ratio: 1920 / 947, focus: 'left top' };
+const SHOT = { type: 'image', src: '/projects/rssdi/doctor-login.webp', url: 'RSSDI Save the Feet 2.0', ratio: 1920 / 998, focus: 'left top' };
 
 export default {
   intro:
@@ -26,7 +26,7 @@ export default {
         {
           type: 'media',
           browser: SHOT,
-          caption: 'The Admin & Subadmin Portal login, with passwordless sign in by email OTP. Screens with patient data stay private.',
+          caption: 'The Doctor Login: Google or email sign in, with patient management, Excel export, bulk import and a sample Excel template. Screens with patient data stay private.',
         },
         {
           type: 'stats',
@@ -66,6 +66,11 @@ export default {
         'The hardest part was access. The master admin controls everything and creates sub admins, and each sub admin only sees and edits what they are allowed to. Every sign in uses a one time password sent to a registered email, so there are no shared passwords to leak.',
       ],
       blocks: [
+        {
+          type: 'media',
+          browser: ADMIN_SHOT,
+          caption: 'The Admin & Subadmin Portal login, with passwordless sign in by email OTP.',
+        },
         {
           type: 'insights',
           items: [

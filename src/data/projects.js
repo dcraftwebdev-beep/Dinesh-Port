@@ -26,7 +26,7 @@ export const projects = [
     client: 'Healthcare · India · Built',
     year: 2026,
     theme: 'sky',
-    media: { type: 'image', src: '/projects/rssdi/login.webp', url: 'RSSDI Save the Feet 2.0', ratio: SCREEN, focus: 'left top' },
+    media: { type: 'image', src: '/projects/rssdi/doctor-login.webp', url: 'RSSDI Save the Feet 2.0', ratio: 1920 / 998, focus: 'left top' },
     summary:
       'A doctor portal, patient portal and multi level admin dashboard, built solo with React, Vite and PHP.',
   },
